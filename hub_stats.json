@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-25T20:36:10+08:00",
+  "source_root": "E:/大规模数据业务/中医/Paper_Workspaces_4Domains",
+  "scan_method": "os.listdir full recursive enumeration of topic directories; size via os.path.getsize; N summed from 00_INDEX.json",
+  "operator": "TRANSCEND DATA LLC (Wyoming, USA)",
+  "website": "https://www.tcmindex.top",
+  "license": "CC-BY-4.0",
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "domain_id_contract": {
+    "formula": 1,
+    "herb": 2,
+    "syndrome": 3,
+    "disease": 4
+  },
+  "assets_per_topic": [
+    "00_cluster_stats_report.json",
+    "01_cluster_stats_tables.md",
+    "03_review_paper_zh.md",
+    "04_review_paper_en.md",
+    "05_review_paper_zhtw.md",
+    "06_review_paper_zh.tex",
+    "07_review_paper_en.tex",
+    "08_seo_metadata_6lang.json",
+    "README.md"
+  ],
+  "domains": {
+    "formulas": {
+      "workspace_dir": "01_Formula_Workspaces",
+      "english_repo_slug": "tcm-index-formulas",
+      "domain_id": 1,
+      "topics": 3928,
+      "index_entries": 3928,
+      "complete_topics": 3926,
+      "partial_topics": 2,
+      "cumulative_N": 175958,
+      "files": 35495,
+      "bytes": 778971904,
+      "size_GB": 0.725,
+      "asset_counts": {
+        "00_cluster_stats_report.json": 3928,
+        "01_cluster_stats_tables.md": 3928,
+        "03_review_paper_zh.md": 3928,
+        "04_review_paper_en.md": 3926,
+        "05_review_paper_zhtw.md": 3928,
+        "06_review_paper_zh.tex": 3926,
+        "07_review_paper_en.tex": 3926,
+        "08_seo_metadata_6lang.json": 3926,
+        "README.md": 3926
+      },
+      "partial_folders": [
+        {
+          "folder": "F2_0503_君药-人参__人参－附子_N10",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "F6_0746_准绳·类方__汤剂_N14",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        }
+      ]
+    },
+    "diseases": {
+      "workspace_dir": "02_Disease_Workspaces",
+      "english_repo_slug": "tcm-index-diseases",
+      "domain_id": 4,
+      "topics": 1861,
+      "index_entries": 1861,
+      "complete_topics": 1860,
+      "partial_topics": 1,
+      "cumulative_N": 44915,
+      "files": 16744,
+      "bytes": 345327655,
+      "size_GB": 0.322,
+      "asset_counts": {
+        "00_cluster_stats_report.json": 1861,
+        "01_cluster_stats_tables.md": 1861,
+        "03_review_paper_zh.md": 1861,
+        "04_review_paper_en.md": 1860,
+        "05_review_paper_zhtw.md": 1861,
+        "06_review_paper_zh.tex": 1860,
+        "07_review_paper_en.tex": 1860,
+        "08_seo_metadata_6lang.json": 1860,
+        "README.md": 1860
+      },
+      "partial_folders": [
+        {
+          "folder": "Dis2_0112_ICD_N_类__湿热下注证_N23",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        }
+      ]
+    },
+    "syndromes": {
+      "workspace_dir": "03_Syndrome_Workspaces",
+      "english_repo_slug": "tcm-index-syndromes",
+      "domain_id": 3,
+      "topics": 16647,
+      "index_entries": 16647,
+      "complete_topics": 16634,
+      "partial_topics": 13,
+      "cumulative_N": 767172,
+      "files": 149746,
+      "bytes": 3182952274,
+      "size_GB": 2.964,
+      "asset_counts": {
+        "00_cluster_stats_report.json": 16647,
+        "01_cluster_stats_tables.md": 16647,
+        "03_review_paper_zh.md": 16641,
+        "04_review_paper_en.md": 16634,
+        "05_review_paper_zhtw.md": 16641,
+        "06_review_paper_zh.tex": 16634,
+        "07_review_paper_en.tex": 16634,
+        "08_seo_metadata_6lang.json": 16634,
+        "README.md": 16634
+      },
+      "partial_folders": [
+        {
+          "folder": "Syn1_2924_湿热证__累及前阴_N23",
+          "missing": [
+            "03_review_paper_zh.md",
+            "04_review_paper_en.md",
+            "05_review_paper_zhtw.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn1_3115_湿热证__累及带脉_N21",
+          "missing": [
+            "03_review_paper_zh.md",
+            "04_review_paper_en.md",
+            "05_review_paper_zhtw.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn1_3598_经络辨证__累及膀胱_N17",
+          "missing": [
+            "03_review_paper_zh.md",
+            "04_review_paper_en.md",
+            "05_review_paper_zhtw.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn1_4182_湿热证__累及肠_N14",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn1_4277_脏腑辨证__累及前阴_N13",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn1_4697_气滞血瘀证__累及肾_N12",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn1_5709_前阴病__累及肾_N9",
+          "missing": [
+            "03_review_paper_zh.md",
+            "04_review_paper_en.md",
+            "05_review_paper_zhtw.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn2_3127_精室系病证__传变_寒凝血瘀证_N19",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn2_4338_肝系病证__传变_肝肾阴虚_湿热留恋证_N14",
+          "missing": [
+            "03_review_paper_zh.md",
+            "04_review_paper_en.md",
+            "05_review_paper_zhtw.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn2_5285_肾系病证__传变_厥阴寒厥证_N12",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn2_7579_膀胱系病证__传变_肝肾阴虚_湿热留恋证_N9",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn2_8668_胆系病证__传变_肝肾阴虚_湿热留恋证_N8",
+          "missing": [
+            "03_review_paper_zh.md",
+            "04_review_paper_en.md",
+            "05_review_paper_zhtw.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Syn3_0553_舌质淡暗__脉沉紧或沉弦_N15",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        }
+      ]
+    },
+    "herbs": {
+      "workspace_dir": "04_Herb_Workspaces",
+      "english_repo_slug": "tcm-index-herbs",
+      "domain_id": 2,
+      "topics": 7888,
+      "index_entries": 7888,
+      "complete_topics": 7881,
+      "partial_topics": 7,
+      "cumulative_N": 428604,
+      "files": 70957,
+      "bytes": 1375940899,
+      "size_GB": 1.281,
+      "asset_counts": {
+        "00_cluster_stats_report.json": 7888,
+        "01_cluster_stats_tables.md": 7888,
+        "03_review_paper_zh.md": 7888,
+        "04_review_paper_en.md": 7881,
+        "05_review_paper_zhtw.md": 7888,
+        "06_review_paper_zh.tex": 7881,
+        "07_review_paper_en.tex": 7881,
+        "08_seo_metadata_6lang.json": 7881,
+        "README.md": 7881
+      },
+      "partial_folders": [
+        {
+          "folder": "Herb2_0849_靶点_雄激素受体_AR__温_N27",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Herb2_0852_靶点_内皮型一氧化氮合酶_eNOS__温_N27",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Herb2_1509_靶点_硫氧还蛋白还原酶TrxR__温_N16",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Herb2_1736_靶点_可溶性鸟苷酸环化酶_sGC__温_N14",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Herb2_2409_靶点_线粒体通透性转换孔mPTP__温_N10",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Herb3_3002_影响P-gp__左甲状腺素钠_铁剂_钙剂_N10",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        },
+        {
+          "folder": "Herb3_3194_影响CYP_A__含鞣质中成药_N9",
+          "missing": [
+            "04_review_paper_en.md",
+            "06_review_paper_zh.tex",
+            "07_review_paper_en.tex",
+            "08_seo_metadata_6lang.json",
+            "README.md"
+          ]
+        }
+      ]
+    }
+  },
+  "totals": {
+    "topics": 30324,
+    "complete_topics": 30301,
+    "partial_topics": 23,
+    "cumulative_N": 1416649,
+    "files": 272942,
+    "bytes": 5683192732,
+    "size_GB": 5.293
+  },
+  "checks": {
+    "index_entries_match_topic_dirs": true,
+    "domains_count": 4,
+    "note": "cumulative_N is the sum of per-topic N over all clusters; clusters may overlap by design, so it is an analytic sample count, not a count of unique entities."
+  }
+}

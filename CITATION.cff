@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: "If you use TCM Index Hub or any of its four domain corpora, please cite this dataset."
+title: "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews"
+abstract: >-
+  Master index and distribution descriptor for four open-science review-paper corpora
+  of computational Traditional Chinese Medicine (30,324 topics, 272,942 files,
+  5.293 GB, cumulative analytic sample size N = 1,416,649). Each topic ships
+  anonymised aggregate statistics JSON, Markdown three-line tables, trilingual review
+  bodies, LaTeX sources and 6-locale SEO metadata. Aggregate, de-identified data only;
+  no patient records, no protected clinical source text. CYP450/DDI and pregnancy
+  warnings are bibliometric research signals, not clinical decision support.
+type: dataset
+authors:
+  - name: "TRANSCEND DATA LLC"
+    affiliation: "Wyoming, USA"
+    website: "https://www.tcmindex.top"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+doi: 10.5281/zenodo.PENDING_HUB_DOI
+url: "https://www.tcmindex.top"
+repository-code: "https://github.com/tcmindex/tcm-index-hub"
+repository-artifact: "https://huggingface.co/datasets/tcmindex/tcm-index-hub"
+version: 1.0.0
+date-released: 2026-12-25
+keywords:
+  - traditional-chinese-medicine
+  - computational-tcm
+  - knowledge-graph
+  - bibliometrics
+  - open-science
+  - multilingual
+  - systems-pharmacology
+  - CYP450
+  - drug-drug-interaction
+  - mcp
+preferred-citation:
+  type: generic
+  title: "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews"
+  authors:
+    - name: "TRANSCEND DATA LLC"
+  year: 2026
+  doi: 10.5281/zenodo.PENDING_HUB_DOI
+  url: "https://www.tcmindex.top"
+  license: CC-BY-4.0
+  notes: "Version 1.0.0; CC BY 4.0; 30,324 topics across four domain corpora."
+references:
+  - type: dataset
+    title: "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews"
+    authors:
+      - name: "TRANSCEND DATA LLC"
+    year: 2026
+    doi: 10.5281/zenodo.PENDING_FORMULA_DOI
+    notes: "3,928 topics; cumulative N = 175,958."
+  - type: dataset
+    title: "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews"
+    authors:
+      - name: "TRANSCEND DATA LLC"
+    year: 2026
+    doi: 10.5281/zenodo.PENDING_DISEASE_DOI
+    notes: "1,861 topics; cumulative N = 44,915."
+  - type: dataset
+    title: "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews"
+    authors:
+      - name: "TRANSCEND DATA LLC"
+    year: 2026
+    doi: 10.5281/zenodo.PENDING_SYNDROME_DOI
+    notes: "16,647 topics; cumulative N = 767,172."
+  - type: dataset
+    title: "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews"
+    authors:
+      - name: "TRANSCEND DATA LLC"
+    year: 2026
+    doi: 10.5281/zenodo.PENDING_HERB_DOI
+    notes: "7,888 topics; cumulative N = 428,604."

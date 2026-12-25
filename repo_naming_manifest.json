@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-25T20:36:10+08:00",
+  "operator": "TRANSCEND DATA LLC (Wyoming, USA)",
+  "website": "https://www.tcmindex.top",
+  "license": "CC-BY-4.0",
+  "purpose": "Canonical, URL-safe, pure-English repository naming for global dissemination and DOI minting across GitHub, Hugging Face, ModelScope, Kaggle and Zenodo.",
+
+  "naming_convention": {
+    "pattern": "tcm-index-<domain>",
+    "charset": "[a-z0-9-]",
+    "rules": [
+      "Lowercase ASCII letters, digits and hyphens only; no Chinese characters, no underscores, no spaces, no punctuation.",
+      "Stable prefix `tcm-index-` for all five assets so DOI/Zenodo communities, badges and sitemaps can be grouped.",
+      "Singular hub + plural domain corpora: formulas / diseases / syndromes / herbs.",
+      "Slug is identical on every platform; only the namespace and URL template differ.",
+      "Never encode locale, year, version or sample size in the slug (use tags / release tags instead)."
+    ],
+    "forbidden_in_slugs": ["中文", "_", " ", ".", "/", "%", "?", "#", "&", "PENDING", "DOI"],
+    "slug_length_limit": 64
+  },
+
+  "platforms": {
+    "github": {
+      "id": "github",
+      "namespace": "tcmindex",
+      "url_template": "https://github.com/{namespace}/{slug}",
+      "identifier_kind": "repository",
+      "frontmatter_required": false,
+      "notes": "README.md is the default English landing page; add repository topics from each repo's tags.github. Enable the Zenodo GitHub webhook for automatic DOI minting.",
+      "recommended_topics": ["traditional-chinese-medicine", "computational-tcm", "knowledge-graph", "bibliometrics", "open-science", "dataset", "mcp"]
+    },
+    "huggingface": {
+      "id": "huggingface",
+      "namespace": "tcmindex",
+      "repo_type": "dataset",
+      "url_template": "https://huggingface.co/datasets/{namespace}/{slug}",
+      "identifier_kind": "dataset",
+      "frontmatter_required": true,
+      "frontmatter": {
+        "license": "cc-by-4.0",
+        "language": ["en", "zh", "ja", "fr", "es"],
+        "tags": ["traditional-chinese-medicine", "computational-tcm", "knowledge-graph", "bibliometrics", "mcp"],
+        "pretty_name": "TCM Index Hub"
+      },
+      "notes": "YAML frontmatter must be the first block of README.md; `zh` covers both Simplified and Traditional Chinese at platform level."
+    },
+    "modelscope": {
+      "id": "modelscope",
+      "namespace": "tcmindex",
+      "repo_type": "dataset",
+      "url_template": "https://www.modelscope.cn/datasets/{namespace}/{slug}",
+      "identifier_kind": "dataset",
+      "frontmatter_required": true,
+      "notes": "Reuse the Hugging Face YAML frontmatter; ModelScope reads license / language / tags identically."
+    },
+    "kaggle": {
+      "id": "kaggle",
+      "namespace": "tcmindex",
+      "repo_type": "dataset",
+      "url_template": "https://www.kaggle.com/datasets/{namespace}/{slug}",
+      "identifier_kind": "dataset",
+      "frontmatter_required": false,
+      "notes": "Set title and keywords in `dataset-metadata.json`; keep the slug hyphenated and all-ASCII. Kaggle titles allow a Chinese subtitle separated by an em dash.",
+      "dataset_metadata_template": {
+        "title": "<DATASET_TITLE>",
+        "id": "tcmindex/<SLUG>",
+        "licenses": [{"name": "CC BY 4.0"}],
+        "keywords": ["<TAGS>"],
+        "description": "https://www.tcmindex.top"
+      }
+    },
+    "zenodo": {
+      "id": "zenodo",
+      "namespace": "10.5281",
+      "url_template": "https://doi.org/10.5281/zenodo.<record_id>",
+      "identifier_kind": "deposition",
+      "frontmatter_required": false,
+      "deposition_metadata_file": ".zenodo.json",
+      "citation_file": "CITATION.cff",
+      "notes": "One concept DOI for tcm-index-hub plus four sub-corpus DOIs; DOIs are filled via doi_registry.json + inject_doi.py. upload_type=dataset, access_right=open, license=CC-BY-4.0."
+    }
+  },
+
+  "repos": [
+    {
+      "key": "hub",
+      "slug": "tcm-index-hub",
+      "role": "master_index",
+      "domain_id": null,
+      "domain_name": null,
+      "workspace_dir": null,
+      "doi_key": "hub_doi",
+      "doi_placeholder": "10.5281/zenodo.PENDING_HUB_DOI",
+      "stats": {"topics": 30324, "cumulative_N": 1416649, "files": 272942, "size_GB": 5.293},
+      "title_en": "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews",
+      "title_zh": "中医药产业主题索引与结构化数据平台 · 四库开源论文总索引",
+      "dataset_title": "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews — 中医药产业主题索引与结构化数据平台 · 四库开源论文总索引",
+      "platforms": {
+        "github": {"slug": "tcm-index-hub", "url": "https://github.com/tcmindex/tcm-index-hub", "title": "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews — 中医药产业主题索引与结构化数据平台 · 四库开源论文总索引", "tags": ["traditional-chinese-medicine", "computational-tcm", "knowledge-graph", "bibliometrics", "open-science", "dataset", "mcp", "doi", "multilingual"]},
+        "huggingface": {"slug": "tcm-index-hub", "url": "https://huggingface.co/datasets/tcmindex/tcm-index-hub", "title": "TCM Index Hub — 中医药产业主题索引与结构化数据平台 · 四库开源论文总索引", "tags": ["traditional-chinese-medicine", "computational-tcm", "knowledge-graph", "bibliometrics", "mcp", "open-science", "multilingual", "review-papers"]},
+        "modelscope": {"slug": "tcm-index-hub", "url": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-hub", "title": "TCM Index Hub — 中医药产业主题索引与结构化数据平台 · 四库开源论文总索引", "tags": ["traditional-chinese-medicine", "computational-tcm", "knowledge-graph", "bibliometrics", "mcp", "中医药", "开放科学"]},
+        "kaggle": {"slug": "tcm-index-hub", "url": "https://www.kaggle.com/datasets/tcmindex/tcm-index-hub", "title": "TCM Index Hub — 中医药产业主题索引与结构化数据平台 · 四库开源论文总索引", "tags": ["traditional chinese medicine", "computational tcm", "knowledge graph", "bibliometrics", "open science", "multilingual", "mcp"]},
+        "zenodo": {"slug": "tcm-index-hub", "url": "https://doi.org/10.5281/zenodo.PENDING_HUB_DOI", "title": "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews — 中医药产业主题索引与结构化数据平台 · 四库开源论文总索引", "tags": ["traditional-chinese-medicine", "computational-tcm", "bibliometrics", "knowledge-graph", "open-science", "doi", "multilingual"]}
+      }
+    },
+    {
+      "key": "formulas",
+      "slug": "tcm-index-formulas",
+      "role": "domain_corpus",
+      "domain_id": 1,
+      "domain_name": "formula",
+      "workspace_dir": "01_Formula_Workspaces",
+      "doi_key": "formula_doi",
+      "doi_placeholder": "10.5281/zenodo.PENDING_FORMULA_DOI",
+      "stats": {"topics": 3928, "cumulative_N": 175958, "files": 35495, "size_GB": 0.725},
+      "title_en": "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews",
+      "title_zh": "计算方剂学与剂量计量学综述",
+      "dataset_title": "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews — 计算方剂学与剂量计量学综述",
+      "platforms": {
+        "github": {"slug": "tcm-index-formulas", "url": "https://github.com/tcmindex/tcm-index-formulas", "title": "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews — 计算方剂学与剂量计量学综述", "tags": ["traditional-chinese-medicine", "computational-tcm", "formula-science", "dosage-metrology", "bibliometrics", "dataset", "mcp"]},
+        "huggingface": {"slug": "tcm-index-formulas", "url": "https://huggingface.co/datasets/tcmindex/tcm-index-formulas", "title": "TCM Index Formulas — 计算方剂学与剂量计量学综述", "tags": ["traditional-chinese-medicine", "computational-tcm", "formula-science", "dosage-metrology", "bibliometrics", "review-papers"]},
+        "modelscope": {"slug": "tcm-index-formulas", "url": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-formulas", "title": "TCM Index Formulas — 计算方剂学与剂量计量学综述", "tags": ["traditional-chinese-medicine", "computational-tcm", "方剂学", "剂量计量学", "bibliometrics"]},
+        "kaggle": {"slug": "tcm-index-formulas", "url": "https://www.kaggle.com/datasets/tcmindex/tcm-index-formulas", "title": "TCM Index Formulas — 计算方剂学与剂量计量学综述", "tags": ["traditional chinese medicine", "computational tcm", "formula science", "dosage metrology", "bibliometrics"]},
+        "zenodo": {"slug": "tcm-index-formulas", "url": "https://doi.org/10.5281/zenodo.PENDING_FORMULA_DOI", "title": "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews — 计算方剂学与剂量计量学综述", "tags": ["traditional-chinese-medicine", "computational-tcm", "formula-science", "dosage-metrology", "bibliometrics"]}
+      }
+    },
+    {
+      "key": "diseases",
+      "slug": "tcm-index-diseases",
+      "role": "domain_corpus",
+      "domain_id": 4,
+      "domain_name": "disease",
+      "workspace_dir": "02_Disease_Workspaces",
+      "doi_key": "disease_doi",
+      "doi_placeholder": "10.5281/zenodo.PENDING_DISEASE_DOI",
+      "stats": {"topics": 1861, "cumulative_N": 44915, "files": 16744, "size_GB": 0.322},
+      "title_en": "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews",
+      "title_zh": "中西医结合专病证治规律综述",
+      "dataset_title": "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews — 中西医结合专病证治规律综述",
+      "platforms": {
+        "github": {"slug": "tcm-index-diseases", "url": "https://github.com/tcmindex/tcm-index-diseases", "title": "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews — 中西医结合专病证治规律综述", "tags": ["traditional-chinese-medicine", "integrative-medicine", "computational-tcm", "bibliometrics", "dataset", "mcp"]},
+        "huggingface": {"slug": "tcm-index-diseases", "url": "https://huggingface.co/datasets/tcmindex/tcm-index-diseases", "title": "TCM Index Diseases — 中西医结合专病证治规律综述", "tags": ["traditional-chinese-medicine", "integrative-medicine", "computational-tcm", "bibliometrics", "review-papers"]},
+        "modelscope": {"slug": "tcm-index-diseases", "url": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-diseases", "title": "TCM Index Diseases — 中西医结合专病证治规律综述", "tags": ["traditional-chinese-medicine", "integrative-medicine", "中西医结合", "专病证治", "bibliometrics"]},
+        "kaggle": {"slug": "tcm-index-diseases", "url": "https://www.kaggle.com/datasets/tcmindex/tcm-index-diseases", "title": "TCM Index Diseases — 中西医结合专病证治规律综述", "tags": ["traditional chinese medicine", "integrative medicine", "computational tcm", "bibliometrics"]},
+        "zenodo": {"slug": "tcm-index-diseases", "url": "https://doi.org/10.5281/zenodo.PENDING_DISEASE_DOI", "title": "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews — 中西医结合专病证治规律综述", "tags": ["traditional-chinese-medicine", "integrative-medicine", "computational-tcm", "bibliometrics"]}
+      }
+    },
+    {
+      "key": "syndromes",
+      "slug": "tcm-index-syndromes",
+      "role": "domain_corpus",
+      "domain_id": 3,
+      "domain_name": "syndrome",
+      "workspace_dir": "03_Syndrome_Workspaces",
+      "doi_key": "syndrome_doi",
+      "doi_placeholder": "10.5281/zenodo.PENDING_SYNDROME_DOI",
+      "stats": {"topics": 16647, "cumulative_N": 767172, "files": 149746, "size_GB": 2.964},
+      "title_en": "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews",
+      "title_zh": "中医证候演化网络与辨治计量综述",
+      "dataset_title": "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews — 中医证候演化网络与辨治计量综述",
+      "platforms": {
+        "github": {"slug": "tcm-index-syndromes", "url": "https://github.com/tcmindex/tcm-index-syndromes", "title": "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews — 中医证候演化网络与辨治计量综述", "tags": ["traditional-chinese-medicine", "syndrome-network", "knowledge-graph", "computational-tcm", "bibliometrics", "dataset", "mcp"]},
+        "huggingface": {"slug": "tcm-index-syndromes", "url": "https://huggingface.co/datasets/tcmindex/tcm-index-syndromes", "title": "TCM Index Syndromes — 中医证候演化网络与辨治计量综述", "tags": ["traditional-chinese-medicine", "syndrome-network", "knowledge-graph", "computational-tcm", "bibliometrics", "review-papers"]},
+        "modelscope": {"slug": "tcm-index-syndromes", "url": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-syndromes", "title": "TCM Index Syndromes — 中医证候演化网络与辨治计量综述", "tags": ["traditional-chinese-medicine", "syndrome-network", "证候", "知识图谱", "bibliometrics"]},
+        "kaggle": {"slug": "tcm-index-syndromes", "url": "https://www.kaggle.com/datasets/tcmindex/tcm-index-syndromes", "title": "TCM Index Syndromes — 中医证候演化网络与辨治计量综述", "tags": ["traditional chinese medicine", "syndrome network", "knowledge graph", "computational tcm", "bibliometrics"]},
+        "zenodo": {"slug": "tcm-index-syndromes", "url": "https://doi.org/10.5281/zenodo.PENDING_SYNDROME_DOI", "title": "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews — 中医证候演化网络与辨治计量综述", "tags": ["traditional-chinese-medicine", "syndrome-network", "knowledge-graph", "computational-tcm", "bibliometrics"]}
+      }
+    },
+    {
+      "key": "herbs",
+      "slug": "tcm-index-herbs",
+      "role": "domain_corpus",
+      "domain_id": 2,
+      "domain_name": "herb",
+      "workspace_dir": "04_Herb_Workspaces",
+      "doi_key": "herb_doi",
+      "doi_placeholder": "10.5281/zenodo.PENDING_HERB_DOI",
+      "stats": {"topics": 7888, "cumulative_N": 428604, "files": 70957, "size_GB": 1.281},
+      "title_en": "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews",
+      "title_zh": "中药系统药理学与 CYP450/DDI 安全预警综述",
+      "dataset_title": "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews — 中药系统药理学与 CYP450/DDI 安全预警综述",
+      "platforms": {
+        "github": {"slug": "tcm-index-herbs", "url": "https://github.com/tcmindex/tcm-index-herbs", "title": "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews — 中药系统药理学与 CYP450/DDI 安全预警综述", "tags": ["traditional-chinese-medicine", "systems-pharmacology", "cyp450", "drug-interaction", "computational-tcm", "dataset", "mcp"]},
+        "huggingface": {"slug": "tcm-index-herbs", "url": "https://huggingface.co/datasets/tcmindex/tcm-index-herbs", "title": "TCM Index Herbs — 中药系统药理学与 CYP450/DDI 安全预警综述", "tags": ["traditional-chinese-medicine", "systems-pharmacology", "cyp450", "drug-interaction", "computational-tcm", "review-papers"]},
+        "modelscope": {"slug": "tcm-index-herbs", "url": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-herbs", "title": "TCM Index Herbs — 中药系统药理学与 CYP450/DDI 安全预警综述", "tags": ["traditional-chinese-medicine", "systems-pharmacology", "cyp450", "中药系统药理学", "药物相互作用"]},
+        "kaggle": {"slug": "tcm-index-herbs", "url": "https://www.kaggle.com/datasets/tcmindex/tcm-index-herbs", "title": "TCM Index Herbs — 中药系统药理学与 CYP450/DDI 安全预警综述", "tags": ["traditional chinese medicine", "systems pharmacology", "cyp450", "drug interaction", "computational tcm"]},
+        "zenodo": {"slug": "tcm-index-herbs", "url": "https://doi.org/10.5281/zenodo.PENDING_HERB_DOI", "title": "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews — 中药系统药理学与 CYP450/DDI 安全预警综述", "tags": ["traditional-chinese-medicine", "systems-pharmacology", "cyp450", "drug-interaction", "computational-tcm"]}
+      }
+    }
+  ],
+
+  "doi_placeholders": {
+    "hub_doi": "10.5281/zenodo.PENDING_HUB_DOI",
+    "formula_doi": "10.5281/zenodo.PENDING_FORMULA_DOI",
+    "disease_doi": "10.5281/zenodo.PENDING_DISEASE_DOI",
+    "syndrome_doi": "10.5281/zenodo.PENDING_SYNDROME_DOI",
+    "herb_doi": "10.5281/zenodo.PENDING_HERB_DOI"
+  },
+
+  "language_frontmatter": {
+    "license": "cc-by-4.0",
+    "language": ["en", "zh", "ja", "fr", "es"],
+    "tags": ["traditional-chinese-medicine", "computational-tcm", "knowledge-graph", "bibliometrics", "mcp"],
+    "pretty_name": "TCM Index Hub"
+  },
+
+  "consistency_checks": {
+    "total_topics": 30324,
+    "total_cumulative_N": 1416649,
+    "total_files": 272942,
+    "total_size_GB": 5.293,
+    "repos_count": 5,
+    "platforms_count": 5,
+    "all_slugs_ascii_url_safe": true,
+    "source": "hub_stats.json (full on-disk scan of Paper_Workspaces_4Domains)"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-25T20:36:10+08:00",
+  "doi_source": "Zenodo (concept DOI + 4 sub-corpus DOIs) or Figshare",
+  "doi_format": "10.<registrant>/<suffix>, e.g. 10.5281/zenodo.1234567 or 10.6084/m9.figshare.12345678",
+  "instructions": "Replace the five placeholder values below with real DOIs, then run `python inject_doi.py` from this directory. Use `--check` first to validate, `--dry-run` to preview. Pending keys are left untouched and reported as pending in doi_export_for_website.json.",
+  "hub_doi": "10.5281/zenodo.PENDING_HUB_DOI",
+  "formula_doi": "10.5281/zenodo.PENDING_FORMULA_DOI",
+  "disease_doi": "10.5281/zenodo.PENDING_DISEASE_DOI",
+  "syndrome_doi": "10.5281/zenodo.PENDING_SYNDROME_DOI",
+  "herb_doi": "10.5281/zenodo.PENDING_HERB_DOI"
+}

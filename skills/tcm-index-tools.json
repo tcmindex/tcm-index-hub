@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "name": "tcm-index-hub",
+  "description": "MCP tool manifest for the TCM Index Hub. Public read access uses the REST endpoints listed per tool; JSON-RPC 2.0 MCP Server deployment is an enterprise entitlement.",
+  "protocol": "JSON-RPC 2.0 (MCP tools/call)",
+  "api_base": "https://www.tcmindex.top/api/v1",
+  "fallback_api_base": "http://127.0.0.1:8787/api/v1",
+  "license": "CC-BY-4.0",
+  "operator": "TRANSCEND DATA LLC (Wyoming, USA)",
+  "website": "https://www.tcmindex.top",
+  "domain_ids": {"formula": 1, "herb": 2, "syndrome": 3, "disease": 4},
+  "languages": ["zh-CN", "zh-TW", "en", "ja", "fr", "es"],
+  "lang_fallback": ["zh-CN", "zh-TW", "en", "ja", "fr", "es"],
+  "tools": [
+    {
+      "name": "tcm_index_list_papers",
+      "description": "List and filter the 30,324 review papers across four domain corpora.",
+      "endpoint": "GET /api/v1/papers",
+      "parameters": {
+        "domain": "string|number, one of formula|1, herb|2, syndrome|3, disease|4",
+        "q": "string, matches title_zh / title_en / folder_name",
+        "dim": "string, folder-name prefix, e.g. F1, Herb3",
+        "only_full": "0|1, exclude partially generated topics",
+        "sort": "n_desc|n_asc|title",
+        "lang": "zh-CN|zh-TW|en|ja|fr|es",
+        "page": "integer >= 1",
+        "page_size": "integer 1..100"
+      },
+      "returns": ["total", "items[].cluster_id", "items[].folder", "items[].title_zh", "items[].title_en", "items[].sample_size_N", "items[].entity_count", "items[].has_stats", "items[].has_full_paper", "items[].has_tables", "items[].has_seo"],
+      "skill": "skills/tcm-index-retrieval/SKILL.md"
+    },
+    {
+      "name": "tcm_index_get_paper",
+      "description": "Fetch full detail for one stratified topic: stats, SEO, three-line tables, review body and asset URLs.",
+      "endpoint": "GET /api/v1/papers/{domain}/{folder}",
+      "parameters": {"domain": "string", "folder": "string (URL-encoded workspace directory name)", "lang": "string"},
+      "returns": ["stats", "seo", "locale_seo", "tables_markdown", "body_markdown", "body_available_langs", "tex_urls", "pdf_urls", "files", "assets", "sample_size_N"],
+      "asset_endpoints": ["GET /api/v1/papers/{domain}/{folder}/tex", "GET /api/v1/papers/{domain}/{folder}/pdf"],
+      "skill": "skills/tcm-index-retrieval/SKILL.md"
+    },
+    {
+      "name": "tcm_index_search_entities",
+      "description": "Cross-domain entity/alias search and resolution.",
+      "endpoints": ["GET /api/v1/search", "GET /api/v1/resolve/{code_or_alias}", "GET /api/v1/entity/{domain}/{code}", "GET /api/v1/catalog/{domain}"],
+      "parameters": {"q": "string", "domain": "string|number", "lang": "string", "page": "integer", "page_size": "integer", "prefix": "string"},
+      "returns": ["items[].code", "items[].name", "items[].name_en", "items[].langs", "entity", "adapted", "raw", "fallback"],
+      "skill": "skills/tcm-index-retrieval/SKILL.md"
+    },
+    {
+      "name": "tcm_index_get_statistics",
+      "description": "Return anonymised aggregate statistics JSON and Markdown three-line tables for a topic.",
+      "endpoint": "GET /api/v1/papers/{domain}/{folder}",
+      "offline_files": ["00_cluster_stats_report.json", "01_cluster_stats_tables.md"],
+      "fields_by_domain": {
+        "formula": ["herb_count_stats", "total_grams_stats", "pregnancy_warning_pct", "ddi_warning_pct", "top_herbs", "top_pairs", "top_diseases", "top_mechanisms", "top_comparative_formulas"],
+        "herb": ["top_targets", "top_pair_herbs", "cyp450_impact_stats", "top_ddi_drug_classes", "top_processed_products", "top_formulas"],
+        "syndrome": ["top_core_symptoms", "top_formulas", "top_herbs", "top_transmission_targets", "top_confounding_syndromes", "top_acupoints"],
+        "disease": ["top_patterns", "top_methods", "top_formulas", "top_patent_medicines", "top_confounding_diseases", "top_acupoints"]
+      },
+      "common_fields": ["domain", "folder_name", "dimension", "draft_title", "sample_size_N"],
+      "returns": ["stats", "tables_markdown"],
+      "skill": "skills/tcm-statistics-tables/SKILL.md"
+    },
+    {
+      "name": "tcm_index_check_cyp450_ddi",
+      "description": "Flag CYP450/P-gp enzyme impact, high-risk western drug classes, processed products, and pregnancy/DDI warning shares. Research signal only, NOT clinical decision support.",
+      "endpoint": "GET /api/v1/papers/{domain}/{folder}",
+      "fields": ["cyp450_impact_stats", "top_ddi_drug_classes", "top_processed_products", "top_pair_herbs", "pregnancy_warning_pct", "ddi_warning_pct"],
+      "sandbox_reference": "website/src/data/extendedEntities.ts :: Live Executable CYP450 & Drug Interaction Checker for MCP Tool Sandbox",
+      "required_disclaimer": "CYP450/DDI alerts and pregnancy-warning percentages are bibliometric signals for research and indexing, not clinical decision support, prescribing guidance or a substitute for professional judgement.",
+      "skill": "skills/tcm-cyp450-ddi/SKILL.md"
+    },
+    {
+      "name": "tcm_index_get_seo_metadata",
+      "description": "Retrieve six-locale SEO titles, descriptions, keywords, paper titles, summaries and methodology notes.",
+      "endpoint": "GET /api/v1/papers/{domain}/{folder}",
+      "offline_file": "08_seo_metadata_6lang.json",
+      "returns": ["seo", "locale_seo", "supported_languages", "locales.<lang>.seo_title", "locales.<lang>.seo_description", "locales.<lang>.seo_keywords", "locales.<lang>.paper_title", "locales.<lang>.summary", "locales.<lang>.methodology_note"],
+      "skill": "skills/tcm-multilingual-seo/SKILL.md"
+    },
+    {
+      "name": "tcm_index_clinical_cot",
+      "description": "Four-examination chain-of-thought reasoning and syndrome-transmission topology (enterprise MCP endpoint).",
+      "endpoint": "/mcp/tools/clinical_cot_reasoning",
+      "access": "enterprise / private MCP Server deployment",
+      "skill": "skills/tcm-cyp450-ddi/SKILL.md"
+    }
+  ],
+  "auxiliary_endpoints": [
+    "GET /api/v1/health",
+    "GET /api/v1/papers/overview",
+    "GET /api/v1/themes/overview",
+    "GET /api/v1/themes/{domain}/{category_slug}",
+    "GET /api/v1/entitlements"
+  ],
+  "guardrails": [
+    "Aggregate-only, de-identified statistics; no patient records, no protected clinical source text.",
+    "Never present bibliometric signals as clinical advice or prescribing guidance.",
+    "CC BY 4.0 attribution to TRANSCEND DATA LLC with link to https://www.tcmindex.top.",
+    "Cite the DOI from doi_registry.json / doi_export_for_website.json once minted."
+  ]
+}

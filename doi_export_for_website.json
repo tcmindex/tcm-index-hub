@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-25T20:47:10+08:00",
+  "target": {
+    "website": "https://www.tcmindex.top",
+    "store": "Cloudflare D1",
+    "table": "paper_clusters / doi_registry",
+    "usage": "Import `rows` into the www.tcmindex.top D1 paper-index table; `doi_url` is the canonical resolver."
+  },
+  "operator": "TRANSCEND DATA LLC (Wyoming, USA)",
+  "license": "CC-BY-4.0",
+  "status": "pending",
+  "summary": {
+    "total": 5,
+    "minted": 0,
+    "pending": 5
+  },
+  "records": [
+    {
+      "key": "hub_doi",
+      "record_type": "hub",
+      "slug": "tcm-index-hub",
+      "domain_id": null,
+      "title_en": "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews",
+      "title_zh": "中医药产业主题索引与结构化数据平台 · 四库开源论文总索引",
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "doi_placeholder": "10.5281/zenodo.PENDING_HUB_DOI",
+      "source": "Zenodo / Figshare",
+      "paper_count": 30324,
+      "cumulative_N": 1416649,
+      "urls": {
+        "github": "https://github.com/tcmindex/tcm-index-hub",
+        "huggingface": "https://huggingface.co/datasets/tcmindex/tcm-index-hub",
+        "modelscope": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-hub",
+        "kaggle": "https://www.kaggle.com/datasets/tcmindex/tcm-index-hub",
+        "zenodo": "https://doi.org/10.5281/zenodo.PENDING_HUB_DOI",
+        "website": "https://www.tcmindex.top"
+      }
+    },
+    {
+      "key": "formula_doi",
+      "record_type": "domain_corpus",
+      "slug": "tcm-index-formulas",
+      "domain_id": 1,
+      "title_en": "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews",
+      "title_zh": "计算方剂学与剂量计量学综述",
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "doi_placeholder": "10.5281/zenodo.PENDING_FORMULA_DOI",
+      "source": "Zenodo / Figshare",
+      "paper_count": 3928,
+      "cumulative_N": 175958,
+      "urls": {
+        "github": "https://github.com/tcmindex/tcm-index-formulas",
+        "huggingface": "https://huggingface.co/datasets/tcmindex/tcm-index-formulas",
+        "modelscope": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-formulas",
+        "kaggle": "https://www.kaggle.com/datasets/tcmindex/tcm-index-formulas",
+        "zenodo": "https://doi.org/10.5281/zenodo.PENDING_FORMULA_DOI",
+        "website": "https://www.tcmindex.top"
+      }
+    },
+    {
+      "key": "disease_doi",
+      "record_type": "domain_corpus",
+      "slug": "tcm-index-diseases",
+      "domain_id": 4,
+      "title_en": "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews",
+      "title_zh": "中西医结合专病证治规律综述",
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "doi_placeholder": "10.5281/zenodo.PENDING_DISEASE_DOI",
+      "source": "Zenodo / Figshare",
+      "paper_count": 1861,
+      "cumulative_N": 44915,
+      "urls": {
+        "github": "https://github.com/tcmindex/tcm-index-diseases",
+        "huggingface": "https://huggingface.co/datasets/tcmindex/tcm-index-diseases",
+        "modelscope": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-diseases",
+        "kaggle": "https://www.kaggle.com/datasets/tcmindex/tcm-index-diseases",
+        "zenodo": "https://doi.org/10.5281/zenodo.PENDING_DISEASE_DOI",
+        "website": "https://www.tcmindex.top"
+      }
+    },
+    {
+      "key": "syndrome_doi",
+      "record_type": "domain_corpus",
+      "slug": "tcm-index-syndromes",
+      "domain_id": 3,
+      "title_en": "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews",
+      "title_zh": "中医证候演化网络与辨治计量综述",
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "doi_placeholder": "10.5281/zenodo.PENDING_SYNDROME_DOI",
+      "source": "Zenodo / Figshare",
+      "paper_count": 16647,
+      "cumulative_N": 767172,
+      "urls": {
+        "github": "https://github.com/tcmindex/tcm-index-syndromes",
+        "huggingface": "https://huggingface.co/datasets/tcmindex/tcm-index-syndromes",
+        "modelscope": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-syndromes",
+        "kaggle": "https://www.kaggle.com/datasets/tcmindex/tcm-index-syndromes",
+        "zenodo": "https://doi.org/10.5281/zenodo.PENDING_SYNDROME_DOI",
+        "website": "https://www.tcmindex.top"
+      }
+    },
+    {
+      "key": "herb_doi",
+      "record_type": "domain_corpus",
+      "slug": "tcm-index-herbs",
+      "domain_id": 2,
+      "title_en": "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews",
+      "title_zh": "中药系统药理学与 CYP450/DDI 安全预警综述",
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "doi_placeholder": "10.5281/zenodo.PENDING_HERB_DOI",
+      "source": "Zenodo / Figshare",
+      "paper_count": 7888,
+      "cumulative_N": 428604,
+      "urls": {
+        "github": "https://github.com/tcmindex/tcm-index-herbs",
+        "huggingface": "https://huggingface.co/datasets/tcmindex/tcm-index-herbs",
+        "modelscope": "https://www.modelscope.cn/datasets/tcmindex/tcm-index-herbs",
+        "kaggle": "https://www.kaggle.com/datasets/tcmindex/tcm-index-herbs",
+        "zenodo": "https://doi.org/10.5281/zenodo.PENDING_HERB_DOI",
+        "website": "https://www.tcmindex.top"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "slug": "tcm-index-hub",
+      "domain_id": null,
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "paper_count": 30324,
+      "title_en": "TCM Index Hub: A Multilingual Open-Science Corpus of Computational Traditional Chinese Medicine Reviews",
+      "title_zh": "中医药产业主题索引与结构化数据平台 · 四库开源论文总索引"
+    },
+    {
+      "slug": "tcm-index-formulas",
+      "domain_id": 1,
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "paper_count": 3928,
+      "title_en": "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews",
+      "title_zh": "计算方剂学与剂量计量学综述"
+    },
+    {
+      "slug": "tcm-index-diseases",
+      "domain_id": 4,
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "paper_count": 1861,
+      "title_en": "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews",
+      "title_zh": "中西医结合专病证治规律综述"
+    },
+    {
+      "slug": "tcm-index-syndromes",
+      "domain_id": 3,
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "paper_count": 16647,
+      "title_en": "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews",
+      "title_zh": "中医证候演化网络与辨治计量综述"
+    },
+    {
+      "slug": "tcm-index-herbs",
+      "domain_id": 2,
+      "doi": null,
+      "doi_url": null,
+      "status": "pending",
+      "paper_count": 7888,
+      "title_en": "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews",
+      "title_zh": "中药系统药理学与 CYP450/DDI 安全预警综述"
+    }
+  ]
+}
