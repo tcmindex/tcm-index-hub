@@ -16,7 +16,20 @@ authors:
     website: "https://www.tcmindex.top"
 license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
-doi: 10.5281/zenodo.PENDING_HUB_DOI
+doi: 10.57967/hf/12804
+identifiers:
+  - type: doi
+    value: 10.57967/hf/12804
+    description: "Hugging Face Dataset DOI (minted primary citation; revision af92edc)"
+  - type: doi
+    value: 10.34740/KAGGLE/DSV/25032714
+    description: "Kaggle Dataset DOI (minted primary citation; dsv/25032714)"
+  - type: url
+    value: "https://www.kaggle.com/dsv/25032714"
+    description: "Kaggle Dataset landing page"
+  - type: url
+    value: "https://zenodo.org/badge/latestdoi/1511380235"
+    description: "Zenodo latest dynamic DOI (GitHub Release auto-archiving, repo ID 1511380235)"
 url: "https://www.tcmindex.top"
 repository-code: "https://github.com/tcmindex/tcm-index-hub"
 repository-artifact: "https://huggingface.co/datasets/tcmindex/tcm-index-hub"
@@ -39,10 +52,10 @@ preferred-citation:
   authors:
     - name: "TRANSCEND DATA LLC"
   year: 2026
-  doi: 10.5281/zenodo.PENDING_HUB_DOI
-  url: "https://www.tcmindex.top"
+  doi: 10.57967/hf/12804
+  url: "https://doi.org/10.57967/hf/12804"
   license: CC-BY-4.0
-  notes: "Version 1.0.0; CC BY 4.0; 30,324 topics across four domain corpora."
+  notes: "Version 1.0.0; CC BY 4.0; 30,324 topics across four domain corpora. Kaggle DOI: 10.34740/KAGGLE/DSV/25032714. Zenodo is auto-archived via the GitHub Release hook; latest dynamic DOI: https://zenodo.org/badge/latestdoi/1511380235. Zenodo concept DOI: optional / PENDING."
 references:
   - type: dataset
     title: "TCM Index Formulas: Computational Formula Science and Dosage Metrology Reviews"
@@ -50,25 +63,25 @@ references:
       - name: "TRANSCEND DATA LLC"
     year: 2026
     doi: 10.5281/zenodo.PENDING_FORMULA_DOI
-    notes: "3,928 topics; cumulative N = 175,958."
+    notes: "3,928 topics; cumulative N = 175,958. Zenodo sub-corpus DOI: optional / PENDING."
   - type: dataset
     title: "TCM Index Diseases: Integrative Disease-Specific Pattern-Therapeutics Reviews"
     authors:
       - name: "TRANSCEND DATA LLC"
     year: 2026
     doi: 10.5281/zenodo.PENDING_DISEASE_DOI
-    notes: "1,861 topics; cumulative N = 44,915."
+    notes: "1,861 topics; cumulative N = 44,915. Zenodo sub-corpus DOI: optional / PENDING."
   - type: dataset
     title: "TCM Index Syndromes: Syndrome Evolution Networks and Quantitative Pattern Differentiation Reviews"
     authors:
       - name: "TRANSCEND DATA LLC"
     year: 2026
     doi: 10.5281/zenodo.PENDING_SYNDROME_DOI
-    notes: "16,647 topics; cumulative N = 767,172."
+    notes: "16,647 topics; cumulative N = 767,172. Zenodo sub-corpus DOI: optional / PENDING."
   - type: dataset
     title: "TCM Index Herbs: Systems Pharmacology and CYP450/DDI Safety-Alert Reviews"
     authors:
       - name: "TRANSCEND DATA LLC"
     year: 2026
     doi: 10.5281/zenodo.PENDING_HERB_DOI
-    notes: "7,888 topics; cumulative N = 428,604."
+    notes: "7,888 topics; cumulative N = 428,604. Zenodo sub-corpus DOI: optional / PENDING."

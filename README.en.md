@@ -11,16 +11,22 @@ pretty_name: TCM Index Hub
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Website: tcmindex.top](https://img.shields.io/badge/Website-tcmindex.top-2ea44f.svg)](https://www.tcmindex.top)
+<!-- DOI_BADGE:HF -->
+[![Hugging Face DOI](https://img.shields.io/badge/DOI%20(HF)-10.57967%2Fhf%2F12804-FFD21E.svg)](https://doi.org/10.57967/hf/12804)
+<!-- DOI_BADGE:KAGGLE -->
+[![Kaggle DOI](https://img.shields.io/badge/DOI%20(Kaggle)-10.34740%2FKAGGLE%2FDSV%2F25032714-20BEFF.svg)](https://doi.org/10.34740/KAGGLE/DSV/25032714)
+<!-- DOI_BADGE:ZENODO_DYNAMIC -->
+[![DOI](https://zenodo.org/badge/github/1511380235.svg)](https://zenodo.org/badge/latestdoi/1511380235)
 <!-- DOI_BADGE:HUB -->
-[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_HUB_DOI.svg)](https://doi.org/10.5281/zenodo.PENDING_HUB_DOI)
+<!-- Zenodo concept DOI - PENDING (optional) -->
 <!-- DOI_BADGE:FORMULA -->
-[![Formulas DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_FORMULA_DOI.svg)](https://doi.org/10.5281/zenodo.PENDING_FORMULA_DOI)
+<!-- Zenodo formulas DOI - PENDING (optional) -->
 <!-- DOI_BADGE:DISEASE -->
-[![Diseases DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_DISEASE_DOI.svg)](https://doi.org/10.5281/zenodo.PENDING_DISEASE_DOI)
+<!-- Zenodo diseases DOI - PENDING (optional) -->
 <!-- DOI_BADGE:SYNDROME -->
-[![Syndromes DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_SYNDROME_DOI.svg)](https://doi.org/10.5281/zenodo.PENDING_SYNDROME_DOI)
+<!-- Zenodo syndromes DOI - PENDING (optional) -->
 <!-- DOI_BADGE:HERB -->
-[![Herbs DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_HERB_DOI.svg)](https://doi.org/10.5281/zenodo.PENDING_HERB_DOI)
+<!-- Zenodo herbs DOI - PENDING (optional) -->
 
 > A multilingual, open-science index of four domain-specific review-paper corpora for computational Traditional Chinese Medicine — built for global dissemination, machine agents and DOI minting.
 
@@ -51,6 +57,69 @@ Domain links in this README default to the `en` locale (`/www/en/...`); switch l
 | Disease | [`tcm-index-diseases`](https://github.com/tcm-index/tcm-index-diseases) | `4` | [Disease themes](https://www.tcmindex.top/www/en/themes/index.html) | [Disease reviews](https://www.tcmindex.top/www/en/papers/disease/index.html) |
 | Syndrome | [`tcm-index-syndromes`](https://github.com/tcm-index/tcm-index-syndromes) | `3` | [Syndrome themes](https://www.tcmindex.top/www/en/themes/index.html) | [Syndrome reviews](https://www.tcmindex.top/www/en/papers/syndrome/index.html) |
 | Herb | [`tcm-index-herbs`](https://github.com/tcm-index/tcm-index-herbs) | `2` | [Herb themes](https://www.tcmindex.top/www/en/themes/index.html) | [Herb reviews](https://www.tcmindex.top/www/en/papers/herb/index.html) |
+
+## Deep Category Portals (Fine-Grained Category Direct Links)
+
+All links below are built for this README's locale `{lang}`: `en`. Every category URL comes from the website's published sitemap whitelist (`website/public/sitemap_core.xml`), and the selected slugs are the highest-frequency real categories in `theme_label_stats` — no invented slugs. Search shortcuts use the real `search/index.html?q=...` parameter.
+
+### Four Corpus Review Lists
+
+| Corpus | Review list |
+| :--- | :--- |
+| Formula | [Reviews](https://www.tcmindex.top/www/en/papers/formula/index.html) |
+| Disease | [Reviews](https://www.tcmindex.top/www/en/papers/disease/index.html) |
+| Syndrome | [Reviews](https://www.tcmindex.top/www/en/papers/syndrome/index.html) |
+| Herb | [Reviews](https://www.tcmindex.top/www/en/papers/herb/index.html) |
+
+### High-Frequency Theme Category Pages
+
+Category pages follow the real route `/www/{lang}/themes/{domain}/{slug}.html`; `Entities` is the indexed entity count behind each category.
+
+| Domain | Category slug (real) | Entities | Category page |
+| :--- | :--- | ---: | :--- |
+| `formula` | `F1__清热剂` | 11,236 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F1__%E6%B8%85%E7%83%AD%E5%89%82.html) |
+| `formula` | `F1__温里剂` | 9,558 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F1__%E6%B8%A9%E9%87%8C%E5%89%82.html) |
+| `formula` | `F1__补益剂` | 9,018 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F1__%E8%A1%A5%E7%9B%8A%E5%89%82.html) |
+| `formula` | `F1__清热解毒剂` | 4,322 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F1__%E6%B8%85%E7%83%AD%E8%A7%A3%E6%AF%92%E5%89%82.html) |
+| `formula` | `F1__解表剂` | 2,986 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F1__%E8%A7%A3%E8%A1%A8%E5%89%82.html) |
+| `formula` | `F5__清热主导型` | 35,815 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F5__%E6%B8%85%E7%83%AD%E4%B8%BB%E5%AF%BC%E5%9E%8B.html) |
+| `formula` | `F5__补益主导型` | 17,864 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F5__%E8%A1%A5%E7%9B%8A%E4%B8%BB%E5%AF%BC%E5%9E%8B.html) |
+| `formula` | `F4__归肝经` | 48,962 | [Category page](https://www.tcmindex.top/www/en/themes/formula/F4__%E5%BD%92%E8%82%9D%E7%BB%8F.html) |
+| `disease` | `Dis1__皮肤科` | 2,142 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis1__%E7%9A%AE%E8%82%A4%E7%A7%91.html) |
+| `disease` | `Dis1__中医内科` | 1,824 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis1__%E4%B8%AD%E5%8C%BB%E5%86%85%E7%A7%91.html) |
+| `disease` | `Dis1__消化内科` | 1,531 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis1__%E6%B6%88%E5%8C%96%E5%86%85%E7%A7%91.html) |
+| `disease` | `Dis1__急诊科` | 1,829 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis1__%E6%80%A5%E8%AF%8A%E7%A7%91.html) |
+| `disease` | `Dis1__中医外科` | 1,681 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis1__%E4%B8%AD%E5%8C%BB%E5%A4%96%E7%A7%91.html) |
+| `disease` | `Dis2__ICD_R_类` | 1,633 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis2__ICD_R_%E7%B1%BB.html) |
+| `disease` | `Dis2__ICD_L_类` | 1,602 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis2__ICD_L_%E7%B1%BB.html) |
+| `disease` | `Dis2__ICD_K_类` | 1,156 | [Category page](https://www.tcmindex.top/www/en/themes/disease/Dis2__ICD_K_%E7%B1%BB.html) |
+| `syndrome` | `Syn1__脾系病证` | 31,836 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/Syn1__%E8%84%BE%E7%B3%BB%E7%97%85%E8%AF%81.html) |
+| `syndrome` | `Syn1__肝系病证` | 28,266 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/Syn1__%E8%82%9D%E7%B3%BB%E7%97%85%E8%AF%81.html) |
+| `syndrome` | `Syn1__心系病证` | 22,433 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/Syn1__%E5%BF%83%E7%B3%BB%E7%97%85%E8%AF%81.html) |
+| `syndrome` | `Syn1__肺系病证` | 19,106 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/Syn1__%E8%82%BA%E7%B3%BB%E7%97%85%E8%AF%81.html) |
+| `syndrome` | `Syn1__肾系病证` | 17,295 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/Syn1__%E8%82%BE%E7%B3%BB%E7%97%85%E8%AF%81.html) |
+| `syndrome` | `Syn2__大肠系病证` | 7,319 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/Syn2__%E5%A4%A7%E8%82%A0%E7%B3%BB%E7%97%85%E8%AF%81.html) |
+| `syndrome` | `Syn2__经络系病证` | 6,841 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/Syn2__%E7%BB%8F%E7%BB%9C%E7%B3%BB%E7%97%85%E8%AF%81.html) |
+| `syndrome` | `label__累及脾` | 31,836 | [Category page](https://www.tcmindex.top/www/en/themes/syndrome/label__%E7%B4%AF%E5%8F%8A%E8%84%BE.html) |
+| `herb` | `Herb1__归肝经` | 12,286 | [Category page](https://www.tcmindex.top/www/en/themes/herb/Herb1__%E5%BD%92%E8%82%9D%E7%BB%8F.html) |
+| `herb` | `Herb1__归肺经` | 9,230 | [Category page](https://www.tcmindex.top/www/en/themes/herb/Herb1__%E5%BD%92%E8%82%BA%E7%BB%8F.html) |
+| `herb` | `Herb1__归胃经` | 9,129 | [Category page](https://www.tcmindex.top/www/en/themes/herb/Herb1__%E5%BD%92%E8%83%83%E7%BB%8F.html) |
+| `herb` | `Herb1__归脾经` | 8,384 | [Category page](https://www.tcmindex.top/www/en/themes/herb/Herb1__%E5%BD%92%E8%84%BE%E7%BB%8F.html) |
+| `herb` | `Herb3__影响CYP_A` | 22,444 | [Category page](https://www.tcmindex.top/www/en/themes/herb/Herb3__%E5%BD%B1%E5%93%8DCYP_A.html) |
+| `herb` | `Herb3__影响CYP_C` | 21,924 | [Category page](https://www.tcmindex.top/www/en/themes/herb/Herb3__%E5%BD%B1%E5%93%8DCYP_C.html) |
+| `herb` | `Herb3__影响P-gp` | 21,920 | [Category page](https://www.tcmindex.top/www/en/themes/herb/Herb3__%E5%BD%B1%E5%93%8DP-gp.html) |
+| `herb` | `label__归肝经__平` | 4,034 | [Category page](https://www.tcmindex.top/www/en/themes/herb/label__%E5%BD%92%E8%82%9D%E7%BB%8F__%E5%B9%B3.html) |
+
+### Global Search Shortcuts
+
+| Query | Direct link |
+| :--- | :--- |
+| `清热解毒` | [Search](https://www.tcmindex.top/www/en/search/index.html?q=%E6%B8%85%E7%83%AD%E8%A7%A3%E6%AF%92) |
+| `归肝经` | [Search](https://www.tcmindex.top/www/en/search/index.html?q=%E5%BD%92%E8%82%9D%E7%BB%8F) |
+| `CYP450` | [Search](https://www.tcmindex.top/www/en/search/index.html?q=CYP450) |
+| `脾系病证` | [Search](https://www.tcmindex.top/www/en/search/index.html?q=%E8%84%BE%E7%B3%BB%E7%97%85%E8%AF%81) |
+| `消化内科` | [Search](https://www.tcmindex.top/www/en/search/index.html?q=%E6%B6%88%E5%8C%96%E5%86%85%E7%A7%91) |
+| `解表剂` | [Search](https://www.tcmindex.top/www/en/search/index.html?q=%E8%A7%A3%E8%A1%A8%E5%89%82) |
 
 ## At a Glance
 
@@ -107,34 +176,55 @@ Review bodies: 简体中文 / English / 繁體中文. SEO metadata and hub READM
 
 ## How to Cite
 
-A machine-readable `CITATION.cff` (CFF 1.2.0) is provided at the repository root. Until the Zenodo DOI is minted, use the following BibTeX template — the `doi` field is a placeholder that `inject_doi.py` replaces automatically:
+A machine-readable `CITATION.cff` (CFF 1.2.0) is provided at the repository root. **Primary citations** are the two minted permanent DOIs below (Hugging Face and Kaggle); the Zenodo concept DOI is an optional reserve and is still `PENDING`.
+
+**Hugging Face (primary citation)**
 
 ```bibtex
-@misc{tcm_index_hub_2026,
-  title        = {TCM Index Hub: A Multilingual Open-Science Corpus of Computational
-                  Traditional Chinese Medicine Reviews},
-  author       = {{TRANSCEND DATA LLC}},
-  year         = {2026},
-  howpublished = {\url{https://www.tcmindex.top}},
-  doi          = {PENDING_DOI},
-  url          = {\url{https://doi.org/10.5281/zenodo.PENDING_HUB_DOI}},
-  note         = {Version 1.0.0; CC BY 4.0; 30,324 topics across four domain corpora}
+@misc{transcend_data_llc_2026_tcm_index_hub_hf,
+  title     = {TCM Index Hub: A Multilingual Open-Science Corpus of Computational
+               Traditional Chinese Medicine Reviews},
+  author    = {TRANSCEND DATA LLC},
+  year      = {2026},
+  doi       = {10.57967/hf/12804},
+  url       = {https://doi.org/10.57967/hf/12804},
+  publisher = {Hugging Face},
+  note      = {Dataset revision af92edc; CC BY 4.0; 30,324 topics across four domain corpora}
 }
 ```
 
-`CITATION.cff` is also wired into GitHub's *Cite this repository* button and Zenodo's GitHub release hook.
+**Kaggle (primary citation)**
+
+```bibtex
+@misc{transcend_data_llc_2026,
+  title     = {Tcm-Index-Hub},
+  url       = {https://www.kaggle.com/dsv/25032714},
+  DOI       = {10.34740/KAGGLE/DSV/25032714},
+  publisher = {Kaggle},
+  author    = {TRANSCEND DATA LLC},
+  year      = {2026}
+}
+```
+
+`CITATION.cff` lists both DOIs under `identifiers` and powers GitHub's *Cite this repository* button. Zenodo fields remain optional: once a concept DOI is minted, fill `zenodo_hub_doi` in `doi_registry.json` and run `python inject_doi.py`.
+
+Zenodo is now automatically archived through the GitHub Release hook; the latest dynamic DOI can be resolved at [https://zenodo.org/badge/latestdoi/1511380235](https://zenodo.org/badge/latestdoi/1511380235).
 
 ## DOI Status
 
-Concept DOI and the four sub-corpus DOIs are pending. Fill `doi_registry.json`, then run `python inject_doi.py` to update every README, `CITATION.cff`, `.zenodo.json` and generate the website import file.
+The two **minted primary DOIs** are listed first and are the canonical citations. The five Zenodo entries are **optional reserves** (`PENDING`): they render no badge and do not block release. When Zenodo syncs, fill `doi_registry.json` and run `python inject_doi.py` to update every README, `CITATION.cff`, `.zenodo.json` and the website import file.
 
-| Asset | DOI (placeholder) | Resolve |
-| :--- | :--- | :--- |
-| Hub · Concept DOI | `10.5281/zenodo.PENDING_HUB_DOI` | https://doi.org/10.5281/zenodo.PENDING_HUB_DOI |
-| tcm-index-formulas | `10.5281/zenodo.PENDING_FORMULA_DOI` | https://doi.org/10.5281/zenodo.PENDING_FORMULA_DOI |
-| tcm-index-diseases | `10.5281/zenodo.PENDING_DISEASE_DOI` | https://doi.org/10.5281/zenodo.PENDING_DISEASE_DOI |
-| tcm-index-syndromes | `10.5281/zenodo.PENDING_SYNDROME_DOI` | https://doi.org/10.5281/zenodo.PENDING_SYNDROME_DOI |
-| tcm-index-herbs | `10.5281/zenodo.PENDING_HERB_DOI` | https://doi.org/10.5281/zenodo.PENDING_HERB_DOI |
+Zenodo archiving is **active** via the GitHub Release hook; the latest dynamic DOI resolves at [latestdoi](https://zenodo.org/badge/latestdoi/1511380235).
+
+| Asset | Platform | DOI | Status | Resolve |
+| :--- | :--- | :--- | :--- | :--- |
+| **Hub · Hugging Face Dataset** | Hugging Face | `10.57967/hf/12804` | **Active / Minted** | [https://doi.org/10.57967/hf/12804](https://doi.org/10.57967/hf/12804) |
+| **Hub · Kaggle Dataset** | Kaggle | `10.34740/KAGGLE/DSV/25032714` | **Active / Minted** | [https://doi.org/10.34740/KAGGLE/DSV/25032714](https://doi.org/10.34740/KAGGLE/DSV/25032714) |
+| Hub · Zenodo Concept DOI (GitHub-linked) | Zenodo | `10.5281/zenodo.PENDING_HUB_DOI` (concept reserve) | **Active (GitHub-linked)** | [https://zenodo.org/badge/latestdoi/1511380235](https://zenodo.org/badge/latestdoi/1511380235) |
+| tcm-index-formulas (optional) | Zenodo | `10.5281/zenodo.PENDING_FORMULA_DOI` | Optional / PENDING | — |
+| tcm-index-diseases (optional) | Zenodo | `10.5281/zenodo.PENDING_DISEASE_DOI` | Optional / PENDING | — |
+| tcm-index-syndromes (optional) | Zenodo | `10.5281/zenodo.PENDING_SYNDROME_DOI` | Optional / PENDING | — |
+| tcm-index-herbs (optional) | Zenodo | `10.5281/zenodo.PENDING_HERB_DOI` | Optional / PENDING | — |
 
 ## For AI Agents
 
@@ -144,14 +234,14 @@ Live REST API (Cloudflare Workers gateway contract, same as `website/src/service
 
 | Endpoint | Purpose | Docs / Live |
 | :--- | :--- | :--- |
-| `GET /api/v1/papers` | List/filter review papers (`domain`, `q`, `dim`, `only_full`, `sort=n_desc|n_asc|title`, `lang`, `page`, `page_size`) | [Papers](https://www.tcmindex.top/www/en/papers/index.html) |
-| `GET /api/v1/papers/overview` | Aggregate counts for the four corpora | [Papers](https://www.tcmindex.top/www/en/papers/index.html) |
-| `GET /api/v1/papers/{domain}/{folder}` | Full paper detail: `stats`, `seo`, `tables_markdown`, `body_markdown`, `tex_urls`, `pdf_urls`, `files` | [Papers](https://www.tcmindex.top/www/en/papers/index.html) |
-| `GET /api/v1/papers/{domain}/{folder}/tex` · `/pdf` | LaTeX / PDF asset resolution | [Papers](https://www.tcmindex.top/www/en/papers/index.html) |
+| `GET /api/v1/papers` | List/filter review papers (`domain`, `q`, `dim`, `only_full`, `sort=n_desc\|n_asc\|title`, `lang`, `page`, `page_size`) | [Search](https://www.tcmindex.top/www/en/search/index.html) |
+| `GET /api/v1/papers/overview` | Aggregate counts for the four corpora | [Search](https://www.tcmindex.top/www/en/search/index.html) |
+| `GET /api/v1/papers/{domain}/{folder}` | Full paper detail: `stats`, `seo`, `tables_markdown`, `body_markdown`, `tex_urls`, `pdf_urls`, `files` | [Search](https://www.tcmindex.top/www/en/search/index.html) |
+| `GET /api/v1/papers/{domain}/{folder}/tex` · `/pdf` | LaTeX / PDF asset resolution | [Search](https://www.tcmindex.top/www/en/search/index.html) |
 | `GET /api/v1/search` | Cross-domain entity search (`q`, `domain`, `lang`) | [Search](https://www.tcmindex.top/www/en/search/index.html) |
 | `GET /api/v1/entity/{domain}/{code}` · `/api/v1/resolve/{code_or_alias}` | Entity detail and alias resolution | [Search](https://www.tcmindex.top/www/en/search/index.html) |
-| `GET /api/v1/catalog/{domain}` · `/api/v1/themes/overview` · `/api/v1/themes/{domain}/{category_slug}` | Catalog and theme taxonomy | [Themes](https://www.tcmindex.top/www/en/themes/index.html) |
-| `GET /api/v1/health` · `/api/v1/entitlements` | Health check and access-tier matrix | [API docs](https://www.tcmindex.top/www/en/developers/index.html) |
+| `GET /api/v1/catalog/{domain}` · `/api/v1/themes/overview` · `/api/v1/themes/{domain}/{category_slug}` | Catalog and theme taxonomy | [Search](https://www.tcmindex.top/www/en/search/index.html) |
+| `GET /api/v1/health` · `/api/v1/entitlements` | Health check and access-tier matrix | [Search](https://www.tcmindex.top/www/en/search/index.html) |
 
 Full REST API & MCP reference: [Developers / API docs](https://www.tcmindex.top/www/en/developers/index.html).
 

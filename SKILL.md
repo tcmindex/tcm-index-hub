@@ -59,7 +59,8 @@ For a narrow task, load the matching sub-skill instead of the whole hub:
 | :--- | :--- |
 | `hub_stats.json` | Reproducible scan results: per-domain topics, N, files, bytes, completeness, 23 partial folders |
 | `repo_naming_manifest.json` | Canonical English slugs + per-platform Dataset Titles / Tags for GitHub, Hugging Face, ModelScope, Kaggle, Zenodo |
-| `doi_registry.json` | The 5 DOI slots (`hub_doi`, `formula_doi`, `disease_doi`, `syndrome_doi`, `herb_doi`) |
+| `doi_registry.json` | 7 DOI slots: `huggingface_doi` / `kaggle_doi` (minted primary) + `zenodo_hub_doi` (alias of `hub_doi`) and 4 sub-corpus reserves (optional / PENDING) |
+| `doi_export_for_website.json` | Website- and D1-ready export: `hf_doi`, `kaggle_doi`, `resolve_urls`, `citation_bibtex`, `jsonld`, `zenodo_badge_url` / `zenodo_latestdoi_url`, `rows` |
 | `CITATION.cff` / `.zenodo.json` | Machine-readable citation and Zenodo deposition metadata |
 | `README*.md` (7 files, 6 languages) | Human-facing hub documentation; `README.md` is the English default |
 | `skills/tcm-index-tools.json` | Flat tool manifest mapping MCP tool names → REST endpoints → response fields |
@@ -94,6 +95,31 @@ domain review lists: `papers/{formula|disease|syndrome|herb}/index.html`.
 | Herb | [`tcm-index-herbs`](https://github.com/tcm-index/tcm-index-herbs) | `2` | [Herb themes](https://www.tcmindex.top/www/en/themes/index.html) | [Herb reviews](https://www.tcmindex.top/www/en/papers/herb/index.html) |
 
 Agent routing rule: resolve a locale first, then pick the functional entry; for REST/MCP details use the [Developers / API docs](https://www.tcmindex.top/www/en/developers/index.html).
+
+
+### 3.2 Canonical citation identifiers (minted)
+
+Two permanent DOIs are already minted and are the **primary citations**. Use them in
+any generated citation, JSON-LD `identifier`, or response that credits the hub:
+
+| Platform | DOI | Resolve | Landing / revision |
+| :--- | :--- | :--- | :--- |
+| Hugging Face | `10.57967/hf/12804` | [https://doi.org/10.57967/hf/12804](https://doi.org/10.57967/hf/12804) | [Dataset](https://huggingface.co/datasets/tcmindex/tcm-index-hub) · revision `af92edc` |
+| Kaggle | `10.34740/KAGGLE/DSV/25032714` | [https://doi.org/10.34740/KAGGLE/DSV/25032714](https://doi.org/10.34740/KAGGLE/DSV/25032714) | [Dataset](https://www.kaggle.com/dsv/25032714) |
+
+`doi_registry.json` holds `huggingface_doi`, `kaggle_doi`, `zenodo_hub_doi` (alias of
+`hub_doi`) and the four sub-corpus keys. `doi_export_for_website.json` exposes
+`hf_doi`, `kaggle_doi`, `resolve_urls`, `citation_bibtex` and a schema.org `jsonld`
+block for the website / D1 backfill; the two canonical BibTeX entries live in its
+`citation_bibtex` object. Zenodo archiving is **GitHub-Release-linked and active**:
+the official dynamic badge `https://zenodo.org/badge/github/1511380235.svg` resolves
+through [latestdoi](https://zenodo.org/badge/latestdoi/1511380235) (GitHub repo ID
+`1511380235`), which always returns the newest minted version DOI — no waiting
+required. `zenodo_badge_url`, `zenodo_latestdoi_url` and `zenodo_github_repo_id` are
+recorded in `doi_registry.json` and `doi_export_for_website.json`. The
+`zenodo_hub_doi` / `hub_doi` concept reserve and the four sub-corpus keys stay
+`PENDING` until synced; never emit those as minted DOIs. The Hugging Face and
+Kaggle DOIs remain the authoritative primary citations.
 
 ## 4. REST API (public, read-only)
 
@@ -181,7 +207,7 @@ Example JSON-RPC call:
    are `00_cluster_stats_report.json`, `01_cluster_stats_tables.md`,
    `03_review_paper_zh.md`, `04_review_paper_en.md`, `05_review_paper_zhtw.md`,
    `06_review_paper_zh.tex`, `07_review_paper_en.tex`, `08_seo_metadata_6lang.json`, `README.md`.
-6. Always report `sample_size_N` alongside any percentage, and cite the DOI once minted.
+6. Always report `sample_size_N` alongside any percentage, and cite the minted Hugging Face or Kaggle DOI.
 
 ## 7. Statistical field quick-reference (per domain)
 
@@ -204,14 +230,20 @@ Top-N entries are `{ "<name-key>": str, "freq": int, "pct": float }` triples.
   bibliometric research signals. Never present them as prescribing guidance, diagnosis or a
   substitute for professional judgement; always attach the disclaimer.
 - **Attribution.** CC BY 4.0 — credit **TRANSCEND DATA LLC**, link https://www.tcmindex.top,
-  and cite the DOI from `doi_registry.json` / `doi_export_for_website.json` once available.
+  and cite the minted Hugging Face (`10.57967/hf/12804`) or Kaggle (`10.34740/KAGGLE/DSV/25032714`)
+  DOI from `doi_registry.json` / `doi_export_for_website.json`. Never cite a PENDING Zenodo DOI.
 - **Language fallback.** If a locale is missing, follow the fallback chain rather than
   fabricating translations; labels from `08_seo_metadata_6lang.json` are authoritative.
 - **No estimates.** Quote `hub_stats.json` for counts; do not extrapolate topic numbers.
 
 ## 9. Maintenance
 
-After Zenodo/Figshare DOIs are minted, fill `doi_registry.json` and run
-`python inject_doi.py` from the hub root. It rewrites all `README*.md` badges and BibTeX,
-`CITATION.cff`, `.zenodo.json`, and produces `doi_export_for_website.json` for the
-`www.tcmindex.top` D1 paper-index table. Use `--check` to validate and `--dry-run` to preview.
+`huggingface_doi` and `kaggle_doi` are already minted; the Zenodo concept DOI and
+four sub-corpus DOIs are optional reserves. When Zenodo syncs, fill `zenodo_hub_doi`
+(or `hub_doi`) plus `formula_doi` / `disease_doi` / `syndrome_doi` / `herb_doi` in
+`doi_registry.json`, then run `python inject_doi.py` from the hub root. It rebuilds
+all `README*.md` badges (pending keys render as HTML comments, never broken images),
+updates BibTeX / DOI tokens, `CITATION.cff`, `.zenodo.json` and the manifest Zenodo
+URLs, and regenerates `doi_export_for_website.json` for the `www.tcmindex.top` D1
+table and JSON-LD. Use `--check` to validate, `--dry-run` to preview and `--backup`
+for copies; `previous_dois` supports replacing a DOI that has changed.
